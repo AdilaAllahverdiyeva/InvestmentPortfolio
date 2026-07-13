@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Investment Portfolio</string>
+    <string name="my_portfolio">Portfelim</string>
+    <string name="filter_start_date">01.01.2025</string>
+    <string name="filter_end_date">26.02.2025</string>
+    <string name="filter_type_all">Hamısı</string>
+    <string name="empty_state_orders">İcra gözləyən\nsifarişin yoxdur.</string>
+    <string name="btn_buy_new_stock">+ Yeni səhm al</string>
+    <string name="tab_assets">Aktivlərim</string>
+    <string name="tab_pending">Gözləyənlər</string>
+    <string name="tab_operations">Əməliyyatlar</string>
+    <string name="portfolio_total_value">Portfelin ümumi dəyəri</string>
+    <string name="portfolio_mock_balance">15 842.90 $</string>
+    <string name="portfolio_mock_profit">↗ 23.00 $ (2.00%)</string>
+    <string name="mock_stock_name">Apple Inc</string>
+    <string name="mock_stock_details">12.25 AAPL • 211.21 $</string>
+    <string name="mock_stock_value">2 587,32 $</string>
+    <string name="mock_stock_profit">12.20 $ (15.21%)</string>
+    <string name="sub_tab_all">Hamısı</string>
+    <string name="sub_tab_buy">Alış</string>
+    <string name="sub_tab_sell">Satış</string>
+    <string name="mock_company_name">Apple Inc</string>
+    <string name="mock_transaction_type_buy">Alış</string>
+    <string name="mock_asset_details">· 0.006 AAPL</string>
+    <string name="mock_transaction_amount">0.80 $</string>
+    <string name="mock_transaction_datetime">11.02.2025, 18:30</string>
+</resources>

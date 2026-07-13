@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="investmentportfolio_color_background">#F0F0F1</color>
+    <color name="investmentportfolio_color_surface">#FFFFFFFF</color>
+    <color name="investmentportfolio_color_text_primary">#1A1A1A</color>
+    <color name="investmentportfolio_color_text_secondary">#9B9BA1</color>
+    <color name="investmentportfolio_color_accent_green">#22C55E</color>
+    <color name="investmentportfolio_color_accent_green_dark">#16A34A</color>
+    <color name="investmentportfolio_color_accent_green_light">#DCFCE7</color>
+    <color name="investmentportfolio_color_positive">#22C55E</color>
+    <color name="investmentportfolio_color_negative">#EF4444</color>
+    <color name="investmentportfolio_color_warning">#F59E0B</color>
+    <color name="investmentportfolio_color_surface_muted">#EBEBEC</color>
+    <color name="investmentportfolio_color_divider">#EDEDEE</color>
+    <color name="investmentportfolio_color_tab_selector">#F4F4F6</color>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/investmentportfolio_color_surface"
+    android:paddingHorizontal="@dimen/_13sdp"
+    android:paddingVertical="@dimen/_10sdp">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivStockLogo"
+        android:layout_width="@dimen/_33sdp"
+        android:layout_height="@dimen/_33sdp"
+        android:background="@color/investmentportfolio_color_background"
+        android:padding="@dimen/_5sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/InvestmentProfile.Widget.Imageview.CircleImage" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvStockValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mock_stock_value"
+        android:textAppearance="@style/InvestmentPortfolio.Text.ItemPrimary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ivStockLogo" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvStockName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="16dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="@string/mock_stock_name"
+        android:textAppearance="@style/InvestmentPortfolio.Text.ItemPrimary"
+        app:layout_constraintEnd_toStartOf="@id/tvStockValue"
+        app:layout_constraintStart_toEndOf="@id/ivStockLogo"
+        app:layout_constraintTop_toTopOf="@id/ivStockLogo" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvStockDetails"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:layout_marginEnd="@dimen/_13sdp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="@string/mock_stock_details"
+        android:textAppearance="@style/InvestmentPortfolio.Text.ItemSecondary"
+        app:layout_constraintEnd_toStartOf="@id/tvStockProfit"
+        app:layout_constraintStart_toStartOf="@id/tvStockName"
+        app:layout_constraintTop_toBottomOf="@id/tvStockName" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvStockProfit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_2sdp"
+        android:text="@string/mock_stock_profit"
+        android:textAppearance="@style/InvestmentPortfolio.Text.ProfitPositive"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/ivStockLogo"
+        app:layout_constraintTop_toBottomOf="@id/tvStockValue" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
