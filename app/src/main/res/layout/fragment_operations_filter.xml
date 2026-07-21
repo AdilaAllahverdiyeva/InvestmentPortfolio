@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/investmentportfolio_color_background">
+
+<!--    <androidx.appcompat.widget.AppCompatTextView-->
+<!--        android:id="@+id/btnStartDate"-->
+<!--        style="@style/InvestmentPortfolio.Widget.FilterSpinner"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="@dimen/_13sdp"-->
+<!--        android:layout_marginTop="@dimen/_13sdp"-->
+<!--        android:clickable="true"-->
+<!--        android:focusable="true"-->
+<!--        app:drawableTint="@color/investmentportfolio_color_text_primary"-->
+<!--        android:drawableEnd="@drawable/ic_arrow_bottom"-->
+<!--        android:fontFamily="sans-serif-medium"-->
+<!--        android:text="@string/filter_start_date"-->
+<!--        app:layout_constraintEnd_toStartOf="@id/btnEndDate"-->
+<!--        app:layout_constraintHorizontal_chainStyle="spread"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--    <androidx.appcompat.widget.AppCompatTextView-->
+<!--        android:id="@+id/btnEndDate"-->
+<!--        style="@style/InvestmentPortfolio.Widget.FilterSpinner"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="@dimen/_6sdp"-->
+<!--        android:layout_marginTop="@dimen/_13sdp"-->
+<!--        android:clickable="true"-->
+<!--        android:focusable="true"-->
+<!--        app:drawableTint="@color/investmentportfolio_color_text_primary"-->
+<!--        android:drawableEnd="@drawable/ic_arrow_bottom"-->
+<!--        android:fontFamily="sans-serif-medium"-->
+<!--        android:maxLines="1"-->
+<!--        android:text="@string/filter_end_date"-->
+<!--        app:layout_constraintEnd_toStartOf="@id/btnFilterType"-->
+<!--        app:layout_constraintStart_toEndOf="@id/btnStartDate"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--    <androidx.appcompat.widget.AppCompatTextView-->
+<!--        android:id="@+id/btnFilterType"-->
+<!--        style="@style/InvestmentPortfolio.Widget.FilterSpinner"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="@dimen/_6sdp"-->
+<!--        android:layout_marginTop="@dimen/_13sdp"-->
+<!--        android:layout_marginEnd="@dimen/_13sdp"-->
+<!--        android:clickable="true"-->
+<!--        android:focusable="true"-->
+<!--        app:drawableTint="@color/investmentportfolio_color_text_primary"-->
+<!--        android:drawableEnd="@drawable/ic_arrow_bottom"-->
+<!--        android:fontFamily="sans-serif-medium"-->
+<!--        android:text="@string/filter_type_all"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toEndOf="@id/btnEndDate"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/cardTransactionsContainer"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="0dp"-->
+<!--        android:layout_marginHorizontal="@dimen/_13sdp"-->
+<!--        android:layout_marginTop="@dimen/_13sdp"-->
+<!--        android:layout_marginBottom="@dimen/_13sdp"-->
+<!--        app:cardBackgroundColor="@color/investmentportfolio_color_surface"-->
+<!--        app:cardCornerRadius="@dimen/_13sdp"-->
+<!--        app:cardElevation="0dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/btnStartDate">-->
+
+<!--        <androidx.recyclerview.widget.RecyclerView-->
+<!--            android:id="@+id/rvTransactions"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:overScrollMode="always"-->
+<!--            tools:listitem="@layout/item_transaction_row"-->
+<!--            android:padding="@dimen/_6sdp" />-->
+
+<!--    </androidx.cardview.widget.CardView>-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

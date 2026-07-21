@@ -3,15 +3,19 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    tools:context=".ui.assets.AssetsFragment"
+    xmlns:tools="http://schemas.android.com/tools">
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvAssets"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:clipToPadding="false"
-        android:layout_marginTop="@dimen/_5sdp"
-        android:paddingBottom="@dimen/_13sdp"
+        tools:listitem="@layout/item_stock"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:paddingBottom="@dimen/_16sdp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -32,21 +36,25 @@
         <androidx.appcompat.widget.AppCompatImageView
             android:layout_width="@dimen/_40sdp"
             android:layout_height="@dimen/_40sdp"
+            android:contentDescription="@null"
             android:src="@drawable/img_hourglass" />
 
-        <androidx.appcompat.widget.AppCompatTextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_10sdp"
-            android:text="@string/empty_state_orders" />
+<!--        <androidx.appcompat.widget.AppCompatTextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:gravity="center"-->
+<!--            android:textAppearance="@style/InvestmentPortfolio.Text.ItemPrimary"-->
+<!--            android:textAlignment="center"-->
+<!--            android:layout_marginTop="@dimen/_10sdp"-->
+<!--            android:text="@string/empty_state_orders" />-->
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnNewStock"
-            android:layout_width="wrap_content"
-            style="@style/InvestmentPortfolio.Widget.Button.AddStock"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_13sdp"
-            android:text="@string/btn_buy_new_stock" />
+<!--        <com.google.android.material.button.MaterialButton-->
+<!--            android:id="@+id/btnNewStock"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            style="@style/InvestmentPortfolio.Widget.Button.AddStock"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="@dimen/_13sdp"-->
+<!--            android:text="@string/btn_buy_new_stock" />-->
 
     </LinearLayout>
 

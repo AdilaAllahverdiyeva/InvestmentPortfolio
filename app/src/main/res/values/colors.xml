@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="investmentportfolio_color_background">#F0F0F1</color>
-    <color name="investmentportfolio_color_surface">#FFFFFFFF</color>
     <color name="investmentportfolio_color_text_primary">#1A1A1A</color>
     <color name="investmentportfolio_color_text_secondary">#9B9BA1</color>
     <color name="investmentportfolio_color_accent_green">#22C55E</color>
@@ -13,4 +11,34 @@
     <color name="investmentportfolio_color_surface_muted">#EBEBEC</color>
     <color name="investmentportfolio_color_divider">#EDEDEE</color>
     <color name="investmentportfolio_color_tab_selector">#F4F4F6</color>
+
+
+    <color name="light_green_600">#62C144</color>
+    <color name="blue_grey_900">#0F131E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="indigo_50">#F3F4F8</color>
+    <color name="light_green_300">#80CB68</color>
+    <color name="transaction_expense">#FF3B30</color>
+    <color name="investmentportfolio_color_primary_text">#05070C</color>
+    <color name="bottom_nav_text_color">#969BA6</color>
+    <color name="dots_color">#B0B4C5</color>
+    <color name="selected_dot_color">#05070C</color>
+    <color name="bonus_icon_background">#F6F6F9</color>
+    <color name="card_divider">#EBECEE</color>
+    <color name="investmentportfolio_color_secondary_text">#A1A7BC</color>
+    <color name="tab_indicator_color">#F6F6F9</color>
+    <color name="investmentportfolio_color_background">#F4F4F7</color>
+    <color name="transparent">#00000000</color>
+    <color name="update_banner_background">#43A047</color>
+    <color name="update_button_background">#81C784</color>
+    <color name="update_text_color">@color/white</color>
+    <color name="update_button_text_color">@color/white</color>
+    <color name="tab_selected_text_color">#05070C</color>
+    <color name="tab_unselected_text_color">#A1A7BC</color>
+    <color name="action_button_background">#6CC654</color>
+    <color name="action_text_color">#05070C</color>
+    <color name="transaction_title_color">#05070C</color>
+    <color name="transaction_subtitle_color">#A1A7BC</color>
+    <color name="transaction_amount_color">#05070C</color>
+    <color name="investmentportfolio_toolbar_background">#F6F6F9</color>
 </resources>

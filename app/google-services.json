@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "608832300793",
+    "project_id": "investment-portfolio-2fd86",
+    "storage_bucket": "investment-portfolio-2fd86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608832300793:android:8e699361ff92d03f566428",
+        "android_client_info": {
+          "package_name": "com.example.investmentportfolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1pdvAxSZ8G9zM20UvZicKOnQbwCmimo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

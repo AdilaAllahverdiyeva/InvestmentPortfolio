@@ -1,92 +1,397 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="InvestmentPortfolio.Text.ToolbarTitle" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">18sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>
-        <item name="android:textStyle">bold</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.ToolbarTitle" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">18sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>-->
+<!--        <item name="android:textStyle">bold</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.PortfolioBalance" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">32sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>
-        <item name="android:textStyle">bold</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.PortfolioBalance" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">32sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>-->
+<!--        <item name="android:textStyle">bold</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.LabelMuted" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_text_secondary</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.LabelMuted" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">12sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_text_secondary</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.ProfitPositive" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">13sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_positive</item>
-        <item name="android:textStyle">bold</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.ProfitPositive" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">13sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_positive</item>-->
+<!--        <item name="android:textStyle">bold</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.ItemPrimary" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">15sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>
-        <item name="android:textStyle">bold</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.ItemPrimary" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">15sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>-->
+<!--        <item name="android:textStyle">bold</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.ItemSecondary" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_text_secondary</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.ItemSecondary" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">12sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_text_secondary</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.OperationBuy" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_positive</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.OperationBuy" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">12sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_positive</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.OperationSell" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_negative</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.OperationSell" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">12sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_negative</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Text.OperationCancel" parent="Widget.AppCompat.TextView">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_warning</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Text.OperationCancel" parent="Widget.AppCompat.TextView">-->
+<!--        <item name="android:textSize">12sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_warning</item>-->
+<!--    </style>-->
 
 
-    <style name="InvestmentPortfolio.Widget.PortfolioCard" parent="">
-        <item name="android:background">@color/investmentportfolio_color_surface</item>
-        <item name="android:padding">16dp</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Widget.PortfolioCard" parent="">-->
+<!--        <item name="android:background">@color/investmentportfolio_color_surface</item>-->
+<!--        <item name="android:padding">16dp</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Widget.ListCard" parent="">
-        <item name="android:background">@drawable/bg_card_top</item>
-        <item name="android:paddingTop">16dp</item>
-        <item name="android:paddingStart">16dp</item>
-        <item name="android:paddingEnd">16dp</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Widget.ListCard" parent="">-->
+<!--        <item name="android:background">@drawable/bg_card_top</item>-->
+<!--        <item name="android:paddingTop">16dp</item>-->
+<!--        <item name="android:paddingStart">16dp</item>-->
+<!--        <item name="android:paddingEnd">16dp</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Widget.FilterSpinner" parent="">
-        <item name="android:background">@drawable/bg_filter_spinner</item>
-        <item name="android:paddingStart">12dp</item>
-        <item name="android:paddingEnd">12dp</item>
-        <item name="android:paddingTop">6dp</item>
-        <item name="android:paddingBottom">6dp</item>
-        <item name="android:textSize">13sp</item>
-        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>
-        <item name="android:gravity">center</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Widget.FilterSpinner" parent="">-->
+<!--        <item name="android:background">@drawable/bg_filter_spinner</item>-->
+<!--        <item name="android:paddingStart">12dp</item>-->
+<!--        <item name="android:paddingEnd">12dp</item>-->
+<!--        <item name="android:paddingTop">6dp</item>-->
+<!--        <item name="android:paddingBottom">6dp</item>-->
+<!--        <item name="android:textSize">13sp</item>-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_text_primary</item>-->
+<!--        <item name="android:gravity">center</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentPortfolio.Widget.Button.AddStock" parent="Widget.MaterialComponents.Button.TextButton">
-        <item name="android:textColor">@color/investmentportfolio_color_accent_green_dark</item>
-        <item name="backgroundTint">@color/investmentportfolio_color_accent_green_light</item>
-        <item name="cornerRadius">24dp</item>
-        <item name="android:paddingStart">20dp</item>
-        <item name="android:paddingEnd">20dp</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textAllCaps">false</item>
-    </style>
+<!--    <style name="InvestmentPortfolio.Widget.Button.AddStock" parent="Widget.MaterialComponents.Button.TextButton">-->
+<!--        <item name="android:textColor">@color/investmentportfolio_color_accent_green_dark</item>-->
+<!--        <item name="backgroundTint">@color/investmentportfolio_color_accent_green_light</item>-->
+<!--        <item name="cornerRadius">24dp</item>-->
+<!--        <item name="android:paddingStart">20dp</item>-->
+<!--        <item name="android:paddingEnd">20dp</item>-->
+<!--        <item name="android:textSize">14sp</item>-->
+<!--        <item name="android:textStyle">bold</item>-->
+<!--        <item name="android:textAllCaps">false</item>-->
+<!--    </style>-->
 
-    <style name="InvestmentProfile.Widget.Imageview.CircleImage" parent="">
+<!--    <style name="InvestmentProfile.Widget.Imageview.CircleImage" parent="">-->
+<!--        <item name="cornerFamily">rounded</item>-->
+<!--        <item name="cornerSize">50%</item>-->
+<!--    </style>-->
+
+    <style name="InvestmentPortfolio.Widget.Cardview.TopRoundedCard" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50%</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">1dp</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+        <item name="boxCornerRadiusTopStart">@dimen/_10sdp</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/_10sdp</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/_10sdp</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/_10sdp</item>
+        <item name="hintTextColor">#969BA6</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/_48sdp</item>
+        <item name="cornerRadius">@dimen/_50sdp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/body_medium_14px</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="elevation">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.Button.Secondary" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/_48sdp</item>
+        <item name="cornerRadius">@dimen/_50sdp</item>
+        <item name="android:textColor">@color/blue_grey_900</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/caption_semibold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="elevation">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.TabText" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">13sp</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.TabLayout" parent="">
+        <item name="android:background">@drawable/bg_tab_layout</item>
+        <item name="tabGravity">fill</item>
+        <item name="tabIndicatorHeight">32dp</item>
+        <item name="tabIndicator">@drawable/bg_tab_item_indicator</item>
+        <item name="tabIndicatorFullWidth">true</item>
+        <item name="indicatorColor">#F6F6F9</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="tabTextAppearance">@style/InvestmentPortfolio.TabText</item>
+        <item name="tabRippleColor">@android:color/transparent</item>
+        <item name="tabSelectedTextColor">#05070C</item>
+        <item name="tabTextColor">#A1A7BC</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.UpdateBanner"
+        parent="Widget.Material3.CardView.Outlined">
+
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardBackgroundColor">@color/update_banner_background</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Text.UpdateMessage">
+
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/update_text_color</item>
+        <item name="android:textSize">12sp</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.UpdateButton"
+        parent="Widget.Material3.Button">
+
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textColor">@color/update_button_text_color</item>
+        <item name="android:textSize">12sp</item>
+        <item name="backgroundTint">@color/update_button_background</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="elevation">0dp</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.HomeToolbar"
+        parent="Widget.Material3.Toolbar">
+
+        <item name="android:background">@color/investmentportfolio_toolbar_background</item>
+
+        <item name="contentInsetStart">0dp</item>
+        <item name="contentInsetEnd">0dp</item>
+        <item name="contentInsetLeft">0dp</item>
+        <item name="contentInsetRight">0dp</item>
+
+        <item name="titleMarginTop">0dp</item>
+        <item name="titleMarginBottom">0dp</item>
+        <item name="titleMargins">0dp</item>
+
+        <item name="titleMarginStart">8dp</item>
+
+        <item name="titleTextAppearance">
+            @style/InvestmentPortfolio.Text.ToolbarTitle
+        </item>
+
+        <item name="subtitleTextAppearance">
+            @style/InvestmentPortfolio.Text.ToolbarSubTitle
+        </item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Text.ScreenTitle" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/header2_bold_24px</item>
+    </style>
+
+
+    <style name="InvestmentPortfolio.Text.ScreenTitle.Thin" parent="Widget.AppCompat.TextView">
+    <item name="android:textSize">24sp</item>
+    <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/header_2_light_thin</item> </style>
+
+    <style name="InvestmentPortfolio.Text" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.ScreenTitle.Small" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">16sp</item>
+        <item name="fontFamily">@font/caption_semibold</item>
+    </style>
+
+
+    <style name="InvestmentPortfolio.RadioButton.Text" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="fontFamily">@font/regular</item>
+        <item name="android:textColor">@color/blue_grey_900</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.Cardview" parent="">
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.ScreenTitle.Medium" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">18sp</item>
+        <item name="fontFamily">@font/caption_semibold</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.Subtitle.Thin" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">12sp</item>
+        <item name="fontFamily">@font/regular</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.ToolbarTitle" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">#05070C</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.ToolbarSubTitle" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">12sp</item>
+        <item name="fontFamily">@font/sf_pro_regular</item>
+        <item name="android:textColor">#A1A7BC</item>
+    </style>
+
+    <style name="CircleImageShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.BottomNavigationView"
+        parent="Widget.Material3.BottomNavigationView">
+        <item name="itemTextColor">#969BA6</item>
+        <item name="itemIconTint">@color/bottom_nav_icon_color</item>
+        <item name="itemRippleColor">@android:color/transparent</item>
+        <item name="itemActiveIndicatorStyle">@null</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    <style name="InvestmentPortfolio.Widget.Card.Bonus"
+        parent="Widget.Material3.CardView.Outlined">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">76dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="background">@color/white</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="backgroundTint">@color/white</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.Card.History"
+        parent="Widget.Material3.CardView.Outlined">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="background">@color/white</item>
+        <item name="backgroundTint">@color/white</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.BonusTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/investmentportfolio_color_secondary_text</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.BonusAmount">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/investmentportfolio_color_primary_text</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Text.Date">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/investmentportfolio_color_secondary_text</item>
+        <item name="android:fontFamily">@font/sf_pro_bold</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Image.BonusIcon" parent="">
+        <item name="android:layout_width">36dp</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:contentDescription">@null</item>
+        <item name="android:background">@color/bonus_icon_background</item>
+        <item name="shapeAppearanceOverlay">
+            @style/ShapeAppearance.Material3.Corner.Full
+        </item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.ImageButton" parent="Widget.Material3.Toolbar.Button.Navigation.Circle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:contentDescription">@null</item>
+        <item name="android:padding">0dp</item>
+    </style>
+
+    <style name="InvestmentPortfolio.Widget.ActionButton"
+        parent="Widget.Material3.Button">
+
+        <item name="android:backgroundTint">@color/action_button_background</item>
+        <item name="android:src">@drawable/ic_arrow_right</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Text.Action">
+
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">@color/action_text_color</item>
+
+    </style>
+
+    <style name="InvestmentPortfolio.Text.TransactionTitle">
+
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/transaction_title_color</item>
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+
+
+    <style name="InvestmentPortfolio.Text.TransactionSubtitle">
+
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/transaction_subtitle_color</item>
+
+    </style>
+
+
+
+    <style name="InvestmentPortfolio.Text.TransactionAmount">
+
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/transaction_amount_color</item>
+        <item name="android:textStyle">bold</item>
+
     </style>
 </resources>

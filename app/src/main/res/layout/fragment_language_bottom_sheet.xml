@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal"
+    android:layout_marginHorizontal="@dimen/_8sdp"
+    android:layout_marginBottom="@dimen/_13sdp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/_23sdp"
+    app:cardElevation="8dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="@dimen/_20sdp"
+        android:paddingTop="@dimen/_8sdp"
+        android:paddingBottom="@dimen/_30sdp">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/titleTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_23sdp"
+            android:text="@string/language"
+            android:textAppearance="@style/InvestmentPortfolio.Text.ScreenTitle.Small"
+            android:textColor="@color/blue_grey_900"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/closeBtn"
+            android:layout_width="@dimen/_30sdp"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/img_exit"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/languageGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_16sdp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/titleTxt">
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/azRb"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:fontFamily="@font/regular"
+                android:text="@string/azerbaijani"
+                android:textColor="@color/blue_grey_900"
+                android:textSize="14sp"
+                app:buttonTint="@color/radio_button_color" />
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/ruRb"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:fontFamily="@font/regular"
+                android:text="@string/russian"
+                android:textColor="@color/blue_grey_900"
+                android:textSize="14sp"
+                app:buttonTint="@color/radio_button_color" />
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/enRb"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:fontFamily="@font/regular"
+                android:text="@string/english"
+                android:textColor="@color/blue_grey_900"
+                android:textSize="14sp"
+                app:buttonTint="@color/radio_button_color" />
+
+        </RadioGroup>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
